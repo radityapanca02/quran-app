@@ -1,0 +1,71 @@
+@import 'tailwindcss';
+/* @import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&display=swap'); */
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+span {
+    font-weight: 500;
+}
+
+span[data-type="ghunnah"] {
+    color: green;
+}
+
+span[data-type="idgham"] {
+    color: red;
+}
+
+span[data-type="ikhfa"] {
+    color: blue;
+}
+
+.tajweed {
+    position: relative;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.tajweed:hover::after {
+    content: attr(data-label);
+    position: absolute;
+    bottom: -26px;
+    right: 0;
+    background: #111;
+    color: #fff;
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 6px;
+    white-space: nowrap;
+}
+
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 10px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.15);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255,255,255,0.3);
+}
